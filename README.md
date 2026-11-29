@@ -13,9 +13,15 @@
 # 1) 安装依赖（首次）
 npm install
 
-# 2) 启动（已构建好的前端由后端一起托管）
+# 2) 构建前端（首次必须执行，仓库不包含 web/dist）
+npm run build
+
+# 3) 启动（构建好的前端由后端一起托管）
 npm start
 ```
+
+> Windows 用户也可以直接双击 `启动系统.bat`：它会自动检查并补上 `npm install` 与 `npm run build`，
+> 等服务起来后再打开浏览器。
 
 打开 http://localhost:4000 即可。首次启动会自动建表并写入演示数据。
 
