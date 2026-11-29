@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+web/dist/
+dist/
+build/
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+
+# Runtime data: databases, uploads, snapshots, exports
+storage/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+practice/*.sqlite
+数据库导出/
+
+# Logs
+*.log
+logs/
+
+# Local tools / browser profile (large, private)
+tools/
+.edge-profile/
+shots/
+
+# Packaging output
+dist-package/
+*.zip
+
+# Debug artifacts captured on a specific machine
+scripts/diagnostics/
+scripts/procmon-trace/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Temp
+*.tmp
+*.bak
+~$*

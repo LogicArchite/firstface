@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-ink-50 text-ink-900 antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection {
+    @apply bg-ink-900 text-white;
+  }
+  input,
+  select,
+  textarea {
+    @apply outline-none;
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #d4d4d8 transparent;
+  }
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  *::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-ink-300;
+  }
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+@layer components {
+  .field {
+    @apply w-full rounded-lg border border-ink-200 bg-white px-3 py-2 text-sm text-ink-900 placeholder:text-ink-400 transition
+      focus:border-ink-900 focus:ring-4 focus:ring-ink-900/5 disabled:cursor-not-allowed disabled:bg-ink-100;
+  }
+  .label {
+    @apply mb-1.5 block text-[13px] font-medium text-ink-700;
+  }
+  .hint {
+    @apply mt-1 text-xs text-ink-500;
+  }
+  .card {
+    @apply rounded-xl border border-ink-200 bg-white;
+  }
+  .divider {
+    @apply border-t border-ink-200;
+  }
+  .nav-item {
+    @apply relative flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-ink-600 transition;
+  }
+  .nav-item:hover {
+    @apply bg-ink-100 text-ink-900;
+  }
+  .nav-item[data-active='true'] {
+    @apply bg-ink-900 text-white;
+  }
+  .nav-item[data-active='true']:hover {
+    @apply bg-ink-800 text-white;
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
